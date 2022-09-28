@@ -1,6 +1,6 @@
 ## Setup
 
-1. git clone https://github.com/sn-ravance/struts2-rce
+1. git clone https://github.com/sealmindset/struts2-rce
 1. cd struts2-rce
 1. /mvnw clean package
 1. docker build -t hackme \.
