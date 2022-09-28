@@ -1,5 +1,5 @@
 ## Overview
-The following is a walkthrough for demoing a remote code execution attack using the Apache Struts CVE-2017-5638 Struts2 vulnerabilities that affected Equifax in 2017.
+The following is a walkthrough for demoing a remote code execution attack using the Apache Struts CVE-2017-5638 Struts2 vulnerabilities that affected Equifax in 2017. 
 
 TD;DR [Apache Struts 2](https://en.wikipedia.org/wiki/Apache_Struts_2) is an open-source framework for Java EE applications development used in numerous web applications on the Internet.
 
