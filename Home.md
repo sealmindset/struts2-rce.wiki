@@ -4,7 +4,7 @@
 1. cd struts2-rce
 1. /mvnw clean package
 1. docker build -t hackme \.
-1. 5docker run -d -p 8080:8080 hackme
+1. docker run -d -p 8080:8080 hackme
 
 ### Validate
 Verify  the site is up and running by opening a browser and go to [http://localhost:8080](http://localhost:9080/)
