@@ -12,15 +12,15 @@ Create the repository in GitHub
 
 Copy all of the files from struts2-rce into struts2-fixed
 
-`cp -R -n ~/Documents/struts2-rce/ ~/Documents/GitHub/struts2-fixme/`
+`cp -R -n ~/<path of broken code>/struts2-rce/ ~/<path to copied>/struts2-fixme/`
 
-Remove all of the .git folders and files from ~/Documents/GitHub/struts2-fixme/ 
+Remove all of the .git folders and files from ~/<path to copied>/struts2-fixme/ 
 
 ## Demo the Fix
 
 As you’ve seen I have code that is exploitable.  Again for the sake of time, I’ve made a copy of our bad code.  To verify its not fixed, lets run the Snyk test again.
 
-`cd ~/Documents/struts2-fixed/`
+`cd ~/<path to copied>/struts2-fixed/`
 
 `snyk test --file=pom.xml --severity-threshold=critical`
 
