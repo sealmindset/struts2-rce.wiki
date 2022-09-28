@@ -4,14 +4,14 @@ The following is a walkthrough for demoing a remote code execution attack using 
 TD;DR [Apache Struts 2](https://en.wikipedia.org/wiki/Apache_Struts_2) is an open-source framework for Java EE applications development used in numerous web applications on the Internet.
 
 ## Prerequisites
-Docker Desktop
-Web Browser 
-Access to [Snyk.io](http://snyk.io/) 
-Access to GitHub
-Visual Code Studio with [Snyk](http://snyk.io/) IDE plugin 
-Snyk CLI
-gotty
-tmux
+* Docker Desktop
+* Web Browser 
+* Access to [Snyk.io](http://snyk.io/) 
+* Access to GitHub
+* Visual Code Studio with [Snyk](http://snyk.io/) IDE plugin 
+* Snyk CLI
+* gotty
+* tmux
 
 TD;DR It's understood that while containers are often described as “lightweight VMs” despite nothing is actually virtualized instead the kernel is shared with the host system. Containers are chroot that isolate and define the resources it's allotted. Containers are built from a Dockerfile containing the instructions for setting up the environment and what to do when invoked.
 
